@@ -1,0 +1,121 @@
+Order_ID,Order_Date,City,Food_Chain,Product,Category,Units_Sold,Unit_Price,Sales,Discount,Cost,Profit,Month
+ORD001,2026-01-01,Nagpur,Pizza Hub,Veg Pizza,Pizza,3,250,750,50.0,450.0,250.0,1
+ORD002,2026-02-02,Nashik,Burger Point,Veg Burger,Burger,4,150,600,40.0,320.0,240.0,2
+ORD003,2026-03-03,Kolhapur,Dosa Corner,Masala Dosa,South Indian,5,120,600,30.0,300.0,270.0,3
+ORD004,2026-04-04,Aurangabad,Biryani House,Chicken Biryani,Biryani,2,280,560,20.0,340.0,200.0,4
+ORD005,2026-05-05,Solapur,Cafe Fresh,Cold Coffee,Beverages,6,100,600,60.0,240.0,300.0,5
+ORD006,2026-06-06,Satara,Pizza Hub,Cheese Pizza,Pizza,2,300,600,30.0,360.0,210.0,6
+ORD007,2026-07-07,Sangli,Burger Point,Chicken Burger,Burger,3,180,540,20.0,300.0,220.0,7
+ORD008,2026-08-08,Amravati,Dosa Corner,Plain Dosa,South Indian,4,100,400,20.0,200.0,180.0,8
+ORD009,2026-09-09,Akola,Biryani House,Veg Biryani,Biryani,3,220,660,30.0,330.0,300.0,9
+ORD010,2026-10-10,Latur,Cafe Fresh,Masala Tea,Beverages,8,50,400,20.0,120.0,260.0,10
+ORD011,2026-11-11,Jalgaon,Pizza Hub,Paneer Pizza,Pizza,2,280,560,40.0,330.0,190.0,11
+ORD012,2026-12-12,Ahmednagar,Burger Point,Veg Burger,Burger,5,150,750,50.0,400.0,300.0,12
+ORD013,2026-01-13,Dhule,Dosa Corner,Masala Dosa,South Indian,6,120,720,40.0,360.0,320.0,1
+ORD014,2026-02-14,Nanded,Biryani House,Chicken Biryani,Biryani,2,280,560,30.0,340.0,190.0,2
+ORD015,2026-03-15,Beed,Cafe Fresh,Cold Coffee,Beverages,5,100,500,30.0,200.0,270.0,3
+ORD016,2026-04-16,Nagpur,Burger Point,Chicken Burger,Burger,4,180,720,40.0,400.0,280.0,4
+ORD017,2026-05-17,Nashik,Pizza Hub,Veg Pizza,Pizza,3,250,750,50.0,450.0,250.0,5
+ORD018,2026-06-18,Kolhapur,Biryani House,Veg Biryani,Biryani,4,220,880,40.0,440.0,400.0,6
+ORD019,2026-07-19,Satara,Cafe Fresh,Masala Tea,Beverages,10,50,500,30.0,150.0,320.0,7
+ORD020,2026-08-20,Solapur,Dosa Corner,Masala Dosa,South Indian,5,120,600,30.0,300.0,270.0,8
+ORD021,2026-09-21,Nagpur,Pizza Hub,Veg Pizza,Pizza,2,250,500,15.0,240.0,245.0,9
+ORD022,2026-10-22,Nashik,Burger Point,Cheese Pizza,Pizza,3,300,900,36.0,459.0,405.0,10
+ORD023,2026-11-23,Kolhapur,Dosa Corner,Veg Burger,Burger,4,150,600,30.0,324.0,246.0,11
+ORD024,2026-12-24,Aurangabad,Biryani House,Chicken Burger,Burger,5,180,900,54.0,513.0,333.0,12
+ORD025,2026-01-25,Solapur,Cafe Fresh,Masala Dosa,South Indian,6,120,720,50.4,345.6,324.0,1
+ORD026,2026-02-26,Satara,Pizza Hub,Plain Dosa,South Indian,7,100,700,21.0,357.0,322.0,2
+ORD027,2026-03-27,Sangli,Burger Point,Veg Biryani,Biryani,8,220,1760,70.4,950.4,739.2,3
+ORD028,2026-04-01,Amravati,Dosa Corner,Chicken Biryani,Biryani,9,280,2520,126.0,1436.4,957.6,4
+ORD029,2026-05-02,Akola,Biryani House,Cold Coffee,Beverages,10,100,1000,60.0,480.0,460.0,5
+ORD030,2026-06-03,Latur,Cafe Fresh,Masala Tea,Beverages,2,50,100,7.0,51.0,42.0,6
+ORD031,2026-07-04,Jalgaon,Pizza Hub,Veg Pizza,Pizza,3,250,750,22.5,405.0,322.5,7
+ORD032,2026-08-05,Ahmednagar,Burger Point,Cheese Pizza,Pizza,4,300,1200,48.0,684.0,468.0,8
+ORD033,2026-09-06,Dhule,Dosa Corner,Veg Burger,Burger,5,150,750,37.5,360.0,352.5,9
+ORD034,2026-10-07,Nanded,Biryani House,Chicken Burger,Burger,6,180,1080,64.8,550.8,464.4,10
+ORD035,2026-11-08,Beed,Cafe Fresh,Masala Dosa,South Indian,7,120,840,58.8,453.6,327.6,11
+ORD036,2026-12-09,Nagpur,Pizza Hub,Plain Dosa,South Indian,8,100,800,24.0,456.0,320.0,12
+ORD037,2026-01-10,Nashik,Burger Point,Veg Biryani,Biryani,9,220,1980,79.2,950.4,950.4,1
+ORD038,2026-02-11,Kolhapur,Dosa Corner,Chicken Biryani,Biryani,10,280,2800,140.0,1428.0,1232.0,2
+ORD039,2026-03-12,Aurangabad,Biryani House,Cold Coffee,Beverages,2,100,200,12.0,108.0,80.0,3
+ORD040,2026-04-13,Solapur,Cafe Fresh,Masala Tea,Beverages,3,50,150,10.5,85.5,54.0,4
+ORD041,2026-05-14,Satara,Pizza Hub,Veg Pizza,Pizza,4,250,1000,30.0,480.0,490.0,5
+ORD042,2026-06-15,Sangli,Burger Point,Cheese Pizza,Pizza,5,300,1500,60.0,765.0,675.0,6
+ORD043,2026-07-16,Amravati,Dosa Corner,Veg Burger,Burger,6,150,900,45.0,486.0,369.0,7
+ORD044,2026-08-17,Akola,Biryani House,Chicken Burger,Burger,7,180,1260,75.6,718.2,466.2,8
+ORD045,2026-09-18,Latur,Cafe Fresh,Masala Dosa,South Indian,8,120,960,67.2,460.8,432.0,9
+ORD046,2026-10-19,Jalgaon,Pizza Hub,Plain Dosa,South Indian,9,100,900,27.0,459.0,414.0,10
+ORD047,2026-11-20,Ahmednagar,Burger Point,Veg Biryani,Biryani,10,220,2200,88.0,1188.0,924.0,11
+ORD048,2026-12-21,Dhule,Dosa Corner,Chicken Biryani,Biryani,2,280,560,28.0,319.2,212.8,12
+ORD049,2026-01-22,Nanded,Biryani House,Cold Coffee,Beverages,3,100,300,18.0,144.0,138.0,1
+ORD050,2026-02-23,Beed,Cafe Fresh,Masala Tea,Beverages,4,50,200,14.0,102.0,84.0,2
+ORD051,2026-03-24,Nagpur,Pizza Hub,Veg Pizza,Pizza,5,250,1250,37.5,675.0,537.5,3
+ORD052,2026-04-25,Nashik,Burger Point,Cheese Pizza,Pizza,6,300,1800,72.0,1026.0,702.0,4
+ORD053,2026-05-26,Kolhapur,Dosa Corner,Veg Burger,Burger,7,150,1050,52.5,504.0,493.5,5
+ORD054,2026-06-27,Aurangabad,Biryani House,Chicken Burger,Burger,8,180,1440,86.4,734.4,619.2,6
+ORD055,2026-07-01,Solapur,Cafe Fresh,Masala Dosa,South Indian,9,120,1080,75.6,583.2,421.2,7
+ORD056,2026-08-02,Satara,Pizza Hub,Plain Dosa,South Indian,10,100,1000,30.0,570.0,400.0,8
+ORD057,2026-09-03,Sangli,Burger Point,Veg Biryani,Biryani,2,220,440,17.6,211.2,211.2,9
+ORD058,2026-10-04,Amravati,Dosa Corner,Chicken Biryani,Biryani,3,280,840,42.0,428.4,369.6,10
+ORD059,2026-11-05,Akola,Biryani House,Cold Coffee,Beverages,4,100,400,24.0,216.0,160.0,11
+ORD060,2026-12-06,Latur,Cafe Fresh,Masala Tea,Beverages,5,50,250,17.5,142.5,90.0,12
+ORD061,2026-01-07,Jalgaon,Pizza Hub,Veg Pizza,Pizza,6,250,1500,45.0,720.0,735.0,1
+ORD062,2026-02-08,Ahmednagar,Burger Point,Cheese Pizza,Pizza,7,300,2100,84.0,1071.0,945.0,2
+ORD063,2026-03-09,Dhule,Dosa Corner,Veg Burger,Burger,8,150,1200,60.0,648.0,492.0,3
+ORD064,2026-04-10,Nanded,Biryani House,Chicken Burger,Burger,9,180,1620,97.2,923.4,599.4,4
+ORD065,2026-05-11,Beed,Cafe Fresh,Masala Dosa,South Indian,10,120,1200,84.0,576.0,540.0,5
+ORD066,2026-06-12,Nagpur,Pizza Hub,Plain Dosa,South Indian,2,100,200,6.0,102.0,92.0,6
+ORD067,2026-07-13,Nashik,Burger Point,Veg Biryani,Biryani,3,220,660,26.4,356.4,277.2,7
+ORD068,2026-08-14,Kolhapur,Dosa Corner,Chicken Biryani,Biryani,4,280,1120,56.0,638.4,425.6,8
+ORD069,2026-09-15,Aurangabad,Biryani House,Cold Coffee,Beverages,5,100,500,30.0,240.0,230.0,9
+ORD070,2026-10-16,Solapur,Cafe Fresh,Masala Tea,Beverages,6,50,300,21.0,153.0,126.0,10
+ORD071,2026-11-17,Satara,Pizza Hub,Veg Pizza,Pizza,7,250,1750,52.5,945.0,752.5,11
+ORD072,2026-12-18,Sangli,Burger Point,Cheese Pizza,Pizza,8,300,2400,96.0,1368.0,936.0,12
+ORD073,2026-01-19,Amravati,Dosa Corner,Veg Burger,Burger,9,150,1350,67.5,648.0,634.5,1
+ORD074,2026-02-20,Akola,Biryani House,Chicken Burger,Burger,10,180,1800,108.0,918.0,774.0,2
+ORD075,2026-03-21,Latur,Cafe Fresh,Masala Dosa,South Indian,2,120,240,16.8,129.6,93.6,3
+ORD076,2026-04-22,Jalgaon,Pizza Hub,Plain Dosa,South Indian,3,100,300,9.0,171.0,120.0,4
+ORD077,2026-05-23,Ahmednagar,Burger Point,Veg Biryani,Biryani,4,220,880,35.2,422.4,422.4,5
+ORD078,2026-06-24,Dhule,Dosa Corner,Chicken Biryani,Biryani,5,280,1400,70.0,714.0,616.0,6
+ORD079,2026-07-25,Nanded,Biryani House,Cold Coffee,Beverages,6,100,600,36.0,324.0,240.0,7
+ORD080,2026-08-26,Beed,Cafe Fresh,Masala Tea,Beverages,7,50,350,24.5,199.5,126.0,8
+ORD081,2026-09-27,Nagpur,Pizza Hub,Veg Pizza,Pizza,8,250,2000,60.0,960.0,980.0,9
+ORD082,2026-10-01,Nashik,Burger Point,Cheese Pizza,Pizza,9,300,2700,108.0,1377.0,1215.0,10
+ORD083,2026-11-02,Kolhapur,Dosa Corner,Veg Burger,Burger,10,150,1500,75.0,810.0,615.0,11
+ORD084,2026-12-03,Aurangabad,Biryani House,Chicken Burger,Burger,2,180,360,21.6,205.2,133.2,12
+ORD085,2026-01-04,Solapur,Cafe Fresh,Masala Dosa,South Indian,3,120,360,25.2,172.8,162.0,1
+ORD086,2026-02-05,Satara,Pizza Hub,Plain Dosa,South Indian,4,100,400,12.0,204.0,184.0,2
+ORD087,2026-03-06,Sangli,Burger Point,Veg Biryani,Biryani,5,220,1100,44.0,594.0,462.0,3
+ORD088,2026-04-07,Amravati,Dosa Corner,Chicken Biryani,Biryani,6,280,1680,84.0,957.6,638.4,4
+ORD089,2026-05-08,Akola,Biryani House,Cold Coffee,Beverages,7,100,700,42.0,336.0,322.0,5
+ORD090,2026-06-09,Latur,Cafe Fresh,Masala Tea,Beverages,8,50,400,28.0,204.0,168.0,6
+ORD091,2026-07-10,Jalgaon,Pizza Hub,Veg Pizza,Pizza,9,250,2250,67.5,1215.0,967.5,7
+ORD092,2026-08-11,Ahmednagar,Burger Point,Cheese Pizza,Pizza,10,300,3000,120.0,1710.0,1170.0,8
+ORD093,2026-09-12,Dhule,Dosa Corner,Veg Burger,Burger,2,150,300,15.0,144.0,141.0,9
+ORD094,2026-10-13,Nanded,Biryani House,Chicken Burger,Burger,3,180,540,32.4,275.4,232.2,10
+ORD095,2026-11-14,Beed,Cafe Fresh,Masala Dosa,South Indian,4,120,480,33.6,259.2,187.2,11
+ORD096,2026-12-15,Nagpur,Pizza Hub,Plain Dosa,South Indian,5,100,500,15.0,285.0,200.0,12
+ORD097,2026-01-16,Nashik,Burger Point,Veg Biryani,Biryani,6,220,1320,52.8,633.6,633.6,1
+ORD098,2026-02-17,Kolhapur,Dosa Corner,Chicken Biryani,Biryani,7,280,1960,98.0,999.6,862.4,2
+ORD099,2026-03-18,Aurangabad,Biryani House,Cold Coffee,Beverages,8,100,800,48.0,432.0,320.0,3
+ORD100,2026-04-19,Solapur,Cafe Fresh,Masala Tea,Beverages,9,50,450,31.5,256.5,162.0,4
+ORD101,2026-05-20,Satara,Pizza Hub,Veg Pizza,Pizza,10,250,2500,75.0,1200.0,1225.0,5
+ORD102,2026-06-21,Sangli,Burger Point,Cheese Pizza,Pizza,2,300,600,24.0,306.0,270.0,6
+ORD103,2026-07-22,Amravati,Dosa Corner,Veg Burger,Burger,3,150,450,22.5,243.0,184.5,7
+ORD104,2026-08-23,Akola,Biryani House,Chicken Burger,Burger,4,180,720,43.2,410.4,266.4,8
+ORD105,2026-09-24,Latur,Cafe Fresh,Masala Dosa,South Indian,5,120,600,42.0,288.0,270.0,9
+ORD106,2026-10-25,Jalgaon,Pizza Hub,Plain Dosa,South Indian,6,100,600,18.0,306.0,276.0,10
+ORD107,2026-11-26,Ahmednagar,Burger Point,Veg Biryani,Biryani,7,220,1540,61.6,831.6,646.8,11
+ORD108,2026-12-27,Dhule,Dosa Corner,Chicken Biryani,Biryani,8,280,2240,112.0,1276.8,851.2,12
+ORD109,2026-01-01,Nanded,Biryani House,Cold Coffee,Beverages,9,100,900,54.0,432.0,414.0,1
+ORD110,2026-02-02,Beed,Cafe Fresh,Masala Tea,Beverages,10,50,500,35.0,255.0,210.0,2
+ORD111,2026-03-03,Nagpur,Pizza Hub,Veg Pizza,Pizza,2,250,500,15.0,270.0,215.0,3
+ORD112,2026-04-04,Nashik,Burger Point,Cheese Pizza,Pizza,3,300,900,36.0,513.0,351.0,4
+ORD113,2026-05-05,Kolhapur,Dosa Corner,Veg Burger,Burger,4,150,600,30.0,288.0,282.0,5
+ORD114,2026-06-06,Aurangabad,Biryani House,Chicken Burger,Burger,5,180,900,54.0,459.0,387.0,6
+ORD115,2026-07-07,Solapur,Cafe Fresh,Masala Dosa,South Indian,6,120,720,50.4,388.8,280.8,7
+ORD116,2026-08-08,Satara,Pizza Hub,Plain Dosa,South Indian,7,100,700,21.0,399.0,280.0,8
+ORD117,2026-09-09,Sangli,Burger Point,Veg Biryani,Biryani,8,220,1760,70.4,844.8,844.8,9
+ORD118,2026-10-10,Amravati,Dosa Corner,Chicken Biryani,Biryani,9,280,2520,126.0,1285.2,1108.8,10
+ORD119,2026-11-11,Akola,Biryani House,Cold Coffee,Beverages,10,100,1000,60.0,540.0,400.0,11
+ORD120,2026-12-12,Latur,Cafe Fresh,Masala Tea,Beverages,2,50,100,7.0,57.0,36.0,12
